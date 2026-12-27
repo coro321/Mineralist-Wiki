@@ -1,0 +1,86 @@
+/* MINECRAFT MOD
+鉱物の分布ガイド
+鉱物や岩石がどこで見つかるか、名前やバイオームから探せます。
+開発中のWikiです。分布案や未定の項目を含みます。
+鉱物・岩石を探す
+ディメンション
+生成場所
+クリア 
+Mineralist Wiki
+*/
+
+//Each entry is a Minecraft world-generation record.Use null for unknown fieds.
+const minerals = [
+       {
+              id: 'crocoite',
+              name: 'クロコアイト',
+              en: 'Crocoite',
+              alias: '紅鉛鉱 こうえんこう',
+              color: '#f89969',
+              status: '試作済み',
+              dimension: null,
+              biome: null,
+              placement: null,
+              height: null,
+              image: null,
+              note: '母岩に赤橙色の結晶が付く形で試作。生成条件は未定。',
+              note_en: 'Prototyped as red-orange crystals on host rock. Generation rules TBD.',
+links: [
+   
+]
+
+
+       },
+       // ...他の鉱物も同様に note_en を追加
+       { id: 'serpentinite', name: '蛇紋岩', en: 'Serpentinite', alias: 'じゃもんがん', color: '#a8b98a', status: '実装', dimension: null, biome: null, placement: null, height: null, image: null, 
+              note: '黒みの強い石材を試作。生成条件は未定。' },
+       { id: 'fluorite', name: '蛍石', en: 'Fluorite', alias: 'ほたるいし けいせき フローライト フルオライト', color: '#c3a0ec', status: '実装', dimension: null, biome: null, placement: null, height: ' 0 ~ -40 ', image: null, 
+              note: '照明素材の候補。生成条件は未定。' },
+       { id: 'peridot', name: 'ペリドット', en: 'Peridot', alias: 'かんらん石 橄欖石', color: '#d0dc70', status: '実装', dimension: 'ネザー', biome: '玄武岩デルタ', placement: null, height: null, image: null, 
+              note: null },
+       { id: 'pyrite', name: '黄鉄鉱', en: 'Pyrite', alias: 'おうてっこう パイライト', color: '#e5be68', status: '実装', dimension: 'オーバーワールド', biome: null, placement: null, height: ' 40 ~ 0 ', image: 'pyrite_img.png', 
+              note: null },
+       { id: 'labradorite', name: 'ラブラドライト', en: 'Labradorite', alias: '曹灰長石', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド', biome: null, placement: null, height: ' 20 ~ -10 ', image: null, 
+              note: null },
+       { id: 'prehnite', name: 'ぶどう石', en: 'Prehnite', alias: 'プレナイト ', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド', height: ' 0 ~ 40 ', image: null, 
+              note: null },
+       { id: 'azurite', name: 'アズライト', en: 'Azurite', alias: '', color: '#a8b98a', status: '実装', dimension: null, biome: null, placement: null, height: null, image: null, url: 'https://geology.com/minerals/azurite.shtml?utm_source=chatgpt.com',
+             note: 'アズライトは銅鉱床の風化によって生じる二次鉱物で、二酸化炭素を含んだ水が銅鉱石と反応し、岩盤の亀裂や空洞に析出します。アメリカのアリゾナ州やモロッコ、ナミビアなどにも著名な産地があります。',
+
+             note_en: 'Azurite is a secondary mineral formed through the weathering of copper deposits. Water containing dissolved carbon dioxide reacts with copper-bearing minerals, causing azurite to crystallize in fractures and cavities within rocks. Notable localities include Arizona in the United States, Morocco, and Namibia.',
+links: [
+    {
+        name: 'Wikipedia',
+        //表示するサイト名
+        url: 'https://ja.wikipedia.org/wiki/藍銅鉱',
+        //日本語版・共通のURL
+        url_en: 'https://en.wikipedia.org/wiki/Azurite'
+        //英語版のURL（省略可能）
+    },
+    {
+        name: 'Mindat.org',
+        url: 'https://www.mindat.org/min-447.html'
+    }
+]
+},
+       
+
+
+
+
+
+];
+/* 追記用メモ
+サンストーン sunstone 90 ~ 60 
+ピーターサイト petersite 
+ぶどう石prehnite
+十字石 staurolite
+トルマリンturmalin
+モスアゲート mossagate
+コモンオパール commonopal
+ジャンボライト jamborite
+海王石 neptunite
+アズライト　azrite
+
+
+*/

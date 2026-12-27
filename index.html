@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MineralistWIKI</title>
+  <!-- ① CSSファイルを読み込む -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap brand">
+      <strong>MineralistWIKI</strong>
+      <span>MINERAL &amp; ROCK DATABASE</span>
+ <!-- ▼ 言語切り替えタブを追加 -->
+ <div class="lang-tabs" role="tablist">
+    <button type="button" class="lang-tab active" data-lang="ja">日本語</button>
+    <button type="button" class="lang-tab" data-lang="en">English</button>
+     </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow">CUSTOM MOD WIKI</p>
+      <h1 data-i18n="title">鉱物・岩石データベース</h1>
+    </section>
+
+    <!-- ② search.js が操作する検索・絞り込みフォーム -->
+    <form id="filters">
+      <input type="search" name="q" data-i18n-placeholder="searchPlaceholder" placeholder="鉱物名・別名・特徴で検索...">
+      <select name="dimension" aria-label="ディメンション"></select>
+      <select name="placement" aria-label="生成場所"></select>
+      <button type="reset" data-i18n="reset">リセット</button>
+    </form>
+
+    <!-- ③ 件数と検索結果カードが表示される場所 -->
+    <p id="count"></p>
+    <section id="results"></section>
+  </main>
+
+  <!-- ④ 必ず「minerals.js → search.js」の順番で読み込む -->
+  <script src="minerals.js"></script>
+  <script src="search.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,200 @@
+/* ============================================================
+   MineralistWIKI - スタイル管理ファイル
+   ============================================================
+
+   【役割】
+   サイト全体の外観、配色、文字サイズ、余白、
+   画像の表示方法などを管理する。
+
+   【管理項目】
+   CSS-01 : 基本設定・全体配色
+   CSS-02 : ヘッダー・サイトタイトル
+   CSS-03 : 言語切り替えボタン
+   CSS-04 : 検索欄・絞り込み
+   CSS-05 : 鉱物カード・生成情報
+   CSS-06 : 鉱物画像
+   CSS-07 : 画像拡大表示
+   CSS-08 : 関連資料・外部リンク
+   CSS-09 : スマートフォン対応
+
+   【編集時の注意】
+   ・同じセレクタの重複に注意する。
+   ・同じ優先度の設定では後に書いたものが優先される。
+   ・クラス名の変更時はHTMLとsearch.jsも確認する。
+   ・鉱物の追加や解説文の変更はminerals.jsで行う。
+
+   ============================================================ */
+
+
+
+
+
+   /* ============================================================
+   CSS-01 : 基本設定・全体配色
+   背景色、基本文字色、フォント、ページ全体の余白
+   ============================================================ */
+:root {
+color-scheme: dark;
+font-family: system-ui, sans-serif;
+background: #101518;
+color: #edf1ee;
+--muted: #b8c4c4;
+--panel: #192226;
+--border: #39474d;
+--accent: #edbf79;
+}
+/* ページ全体の初期余白 */
+body {
+margin: 0;
+}
+/* コンテンツの最大幅と中央配置 */
+.wrap {
+max-width: 1100px;
+margin-inline: auto;
+padding-inline: 1rem;
+}
+/* ============================================================
+   CSS-02 : ヘッダー・サイトタイトル
+   ロゴ、サイト名、サブタイトル、ヘッダー背景
+   ============================================================ */
+   /* ヘッダーの背景と下線 */
+header {
+border-bottom: 1px solid var(--border);
+background: #151c20;
+}
+/* サイトタイトル周辺の配置 */
+.brand {
+display: flex;
+gap: 1rem;
+align-items: baseline;
+padding-block: 1rem;
+}
+/* サイトタイトルのフォント */
+.brand strong {
+  font-family: Georgia, serif;
+  font-size: 1.55rem;
+}
+
+.brand span,
+.eyebrow {
+  letter-spacing: 0.16em;
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+
+.intro {
+  padding: clamp(2rem, 6vw, 4rem) 0 1.5rem;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  margin: 0.25rem 0 0;
+}
+/* ============================================================
+   CSS-03 : 言語切り替えボタン
+   日本語・英語の選択状態とボタンの外観
+   ============================================================ */
+.lang-tabs {
+    margin-left: auto;
+    display: flex;
+    gap: 0.25rem;
+    background: var(--panel);
+    padding: 0.25rem;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+}
+
+.lang-tab {
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    padding: 0.35rem 0.75rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.lang-tab.active {
+    background: var(--accent);
+    color: #101518;
+    font-weight: bold;
+}
+
+.mineral-img {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  cursor: zoom-in;
+  transition: filter 0.2s;
+}
+
+.mineral-img:hover {
+  filter: brightness(1.1);
+
+}
+
+.image-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    cursor: zoom-out;
+}
+
+.image-overlay img {
+    max-width: 95vw;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.references-list {
+  display: flex;
+  flex-wrap: wrap;
+
+}
+/* ==========================
+   関連資料・外部リンク
+========================== */
+
+.references {
+  font-size: 14px;
+  font-weight: 40px;
+}
+
+.references-title {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.08;
+  color: #b8b8b8;
+  margin: 0 0 8px;
+}
+.references-list{
+  display:  flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.references-list a {
+  color: #e8bd79;
+  font-size: 15px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.references-list a:hover,
+.references-list a:focus-visible {
+  color: #ffe0a3;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
