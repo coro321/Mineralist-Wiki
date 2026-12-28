@@ -39,7 +39,10 @@ links: [
        { id: 'peridot', name: 'ペリドット', en: 'Peridot', alias: 'かんらん石 橄欖石', color: '#d0dc70', status: '実装', dimension: 'ネザー', biome: '玄武岩デルタ', placement: null, height: null, image: null, 
               note: null },
        { id: 'pyrite', name: '黄鉄鉱', en: 'Pyrite', alias: 'おうてっこう パイライト', color: '#e5be68', status: '実装', dimension: 'オーバーワールド', biome: null, placement: null, height: ' 40 ~ 0 ', image: 'pyrite_img.png', 
-              note.ja: 'パイライトは非常に産出環境が幅広く、熱水鉱床から堆積岩、石炭層までさまざまな環境で形成されます。石炭層や黒色頁岩にも産出することが知られています。' },
+              note: {
+    ja: 'パイライトは非常に産出環境が幅広く、熱水鉱床から堆積岩、石炭層までさまざまな環境で形成されます。石炭層や黒色頁岩にも産出することが知られています。',
+    en: 'Pyrite forms in a wide range of geological environments, from hydrothermal deposits to sedimentary rocks and coal seams. It is also known to occur in black shale and coal seams.'
+}},
        { id: 'labradorite', name: 'ラブラドライト', en: 'Labradorite', alias: '曹灰長石', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド', biome: null, placement: null, height: ' 20 ~ -10 ', image: null, 
               note: null },
        { id: 'prehnite', name: 'ぶどう石', en: 'Prehnite', alias: 'プレナイト ', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド', height: ' 0 ~ 40 ', image: null, 
