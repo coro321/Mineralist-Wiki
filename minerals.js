@@ -368,16 +368,20 @@ links: [
 
 ];
 /* 追記用メモ
-サンストーン sunstone 90 ~ 60 
-ピーターサイト  pietersite
-ぶどう石prehnite
-十字石 staurolite
-トルマリンtourmaline
-モスアゲート mossagate
-コモンオパール commonopal
-ジャンボライト jamborite
-海王石 neptunite
-アズライト　azurite
+pyretecluster -32~128 Stony_peaks Desert Badlands
+sunstone 60~90 nether_wastes
+labradorite -10~20 basalt_deltas frozen_ocean deep_frozen_ocean frozen_peaks
+fluorite -32~96 dripstone_caves
+petersite 0~112 windswept_savanna savanna_plateau eroded_badlands
+Prehnite -32~64 lush_caves stony_shore deep_ocean
+staurolite 16~160 windswept_hills windswept_gravelly jagged_peaks windswept_forest
+turmalin -16~128 jungle sparse_jungle bamboo_jungle
+mossagate -30~60 jungle sparse_jungle bamboo_jungle
+commonopal 0~40 desert
+jamborite -16~96 
+neptunite -32~160 old_growth_pine_taiga old_growth_spruce_taiga taiga
+azrite 16~96 badlands wooded_badlands eroded_badlands
+
 
 
 */
