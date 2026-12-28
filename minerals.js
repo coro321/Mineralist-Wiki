@@ -74,10 +74,25 @@ const minerals = [
                note: ``,
               note_en:`` },
       
-              { id: 'pietersite', name: 'ピーターサイト', en: 'Pietersite', alias: `嵐の石', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド', height: 'Y=0～112', image: null, 
-              note: 'ピーターサイトは、ナミビアと中国に代表的な産地を持つ比較的珍しい宝石です。
+             
+{
+    id: 'pietersite',
+    name: 'ピーターサイト',
+    en: 'Pietersite',
+    alias: '嵐の石',
+    color: '#83c6d0',
+    status: '実装',
+    dimension: 'オーバーワールド',
+    biome: null,
+    placement: null,
+    height: 'Y=0～112',
+    image: null,
+    note: `ピーターサイトは、ナミビアと中国に代表的な産地を持つ比較的珍しい宝石です。
 青石綿（クロシドライト）に由来する繊維状の構造を持ち、石英による珪化などを経て形成されます。`,
-              note_en:'' },
+    note_en: ``,
+    links: []
+},
+
 
 
        { id: 'azurite', name: 'アズライト', en: 'Azurite', alias: '', color: '#a8b98a', status: '実装', dimension: null, biome: null, placement: null, height: 'Y=16～96', image: null, url: 'https://geology.com/minerals/azurite.shtml?utm_source=chatgpt.com',
