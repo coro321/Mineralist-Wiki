@@ -39,12 +39,24 @@ links: [
        { id: 'peridot', name: 'ペリドット', en: 'Peridot', alias: 'かんらん石 橄欖石', color: '#d0dc70', status: '実装', dimension: 'ネザー', biome: '玄武岩デルタ', placement: null, height: null, image: null, 
               note: null },
        { id: 'pyrite', name: '黄鉄鉱', en: 'Pyrite', alias: 'おうてっこう パイライト', color: '#e5be68', status: '実装', dimension: 'オーバーワールド', biome: null, placement: null, height: ' 40 ~ 0 ', image: 'pyrite_img.png', 
-              note: null },
+              note: 'パイライトは非常に産出環境が幅広く、熱水鉱床から堆積岩、石炭層までさまざまな環境で形成されます。石炭層や黒色頁岩にも産出することが知られています。' },
        { id: 'labradorite', name: 'ラブラドライト', en: 'Labradorite', alias: '曹灰長石', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド', biome: null, placement: null, height: ' 20 ~ -10 ', image: null, 
               note: null },
        { id: 'prehnite', name: 'ぶどう石', en: 'Prehnite', alias: 'プレナイト ', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド', height: ' 0 ~ 40 ', image: null, 
               note: null },
-       { id: 'azurite', name: 'アズライト', en: 'Azurite', alias: '', color: '#a8b98a', status: '実装', dimension: null, biome: null, placement: null, height: null, image: null, url: 'https://geology.com/minerals/azurite.shtml?utm_source=chatgpt.com',
+       { id: 'prehnite', name: 'ぶどう石', en: 'Prehnite', alias: 'プレナイト ', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド', height: ' 0 ~ 40 ', image: null, 
+              note: null },
+
+
+
+
+
+
+
+
+
+
+       { id: 'azurite', name: 'アズライト', en: 'Azurite', alias: '', color: '#a8b98a', status: '実装', dimension: null, biome: null, placement: null, height: 'Y=16～96', image: null, url: 'https://geology.com/minerals/azurite.shtml?utm_source=chatgpt.com',
              note: 'アズライトは銅鉱床の風化によって生じる二次鉱物で、二酸化炭素を含んだ水が銅鉱石と反応し、岩盤の亀裂や空洞に析出します。アメリカのアリゾナ州やモロッコ、ナミビアなどにも著名な産地があります。',
 
              note_en: 'Azurite is a secondary mineral formed through the weathering of copper deposits. Water containing dissolved carbon dioxide reacts with copper-bearing minerals, causing azurite to crystallize in fractures and cavities within rocks. Notable localities include Arizona in the United States, Morocco, and Namibia.',
