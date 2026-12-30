@@ -19,9 +19,9 @@ const minerals = [
               color: '#f89969',
               status: '試作済み',
               dimension: null,
-              biome: null,
+              biome: 'taiga snowy_tiaga old_growth_pine_taiga old_growth_spruce_taiga  ',
               placement: null,
-              height: null,
+              height: '0~40 ',
               image: null,
            
 note: `クロコアイトは、1797年のクロムの発見につながった歴史的な鉱物です。その名前は、鮮やかな橙色にちなんでギリシャ語のサフランに由来しています。
@@ -68,7 +68,7 @@ links: [
         url: 'https://www.conservation.ca.gov/cgs/Documents/Publications/CGS-Notes/CGS-Note-57-Serpentinite-and-Serpentine-a11y.pdf'
     }]},
       
-    { id: 'fluorite', name: '蛍石', en: 'Fluorite', alias: 'ほたるいし けいせき フローライト フルオライト', color: '#c3a0ec', status: '実装', dimension: null, biome: null, placement: null, height: ' 0 ~ -40 ', image: null, 
+    { id: 'fluorite', name: '蛍石', en: 'Fluorite', alias: 'ほたるいし けいせき フローライト フルオライト', color: '#c3a0ec', status: '実装', dimension: null, biome: 'dripstone_cavespetersite 0~112 windswept_savanna savanna_plateau eroded_badlands ', placement: null, height: '-32~96 ', image: null, 
               note: '蛍石は熱水鉱床に産出する代表的な鉱物です。特に石灰岩の亀裂や空洞に、フッ素を含む熱水が流れ込むことで形成される例があります。',
               note_en:'',
                links: [ {
@@ -84,7 +84,7 @@ links: [
         url: ''
     }]},
    
-    { id: 'pyrite', name: '黄鉄鉱', en: 'Pyrite', alias: 'おうてっこう パイライト', color: '#e5be68', status: '実装', dimension: 'オーバーワールド', biome: null, placement: null, height: ' 40 ~ 0 ', image: 'pyrite_img.png', 
+    { id: 'pyrite', name: '黄鉄鉱', en: 'Pyrite', alias: 'おうてっこう パイライト', color: '#e5be68', status: '実装', dimension: 'オーバーワールド', biome: 'Stony_peaks Desert Badlands', placement: 床, height: ' -32~128 ', image: 'pyrite_img.png', 
     note: 'パイライトは非常に産出環境が幅広く、熱水鉱床から堆積岩、石炭層までさまざまな環境で形成されます。石炭層や黒色頁岩にも産出することが知られています。',
     note_en: 'Pyrite forms in a wide range of geological environments, from hydrothermal deposits to sedimentary rocks and coal seams. It is also known to occur in black shale and coal seams.'},
    
@@ -121,7 +121,7 @@ links: [
         url: 'https://geology.com/gemstones/labradorite/'
     }]},
      
-    { id: 'prehnite', name: 'ぶどう石', en: 'Prehnite', alias: 'プレーナイト ', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド', height: ' 0 ~ 40 ', image: null, 
+    { id: 'prehnite', name: 'ぶどう石', en: 'Prehnite', alias: 'プレーナイト ', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド',  biome:  ' lush_caves stony_shore deep_ocean ',　height: '-32~64 ', image: null, 
               
 note: `ぶどう石は、1788年にオランダの軍人ヘンドリック・フォン・プレーンにちなんで命名された鉱物で、人名に由来する名前を与えられた最初の鉱物とされています。日本では、結晶の集合体がぶどうの房に似ていることから、ぶどう石と呼ばれています。
 
@@ -215,7 +215,7 @@ links: [
         url: 'https://www.mindat.org/min-447.html'
     }]},
        
- { id: 'sunstone', name: 'サンストーン', en: 'Sunstone', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: '', placement: null, height: null, image: null, 
+ { id: 'sunstone', name: 'サンストーン', en: 'Sunstone', alias: '', color: '#d0dc70', status: '実装', dimension: 'nether', biome: 'nether_wastes ', placement: 床, height:  '60~90 ', image: null, 
                 
 note: `サンストーンは、太陽の光を閉じ込めたような輝きを持つ長石類の宝石です。結晶内部に含まれる赤鉄鉱や自然銅などの微細な板状結晶が光を反射することで、アベンチュレッセンスと呼ばれる独特の光学現象を示すことがあります。
 
@@ -246,7 +246,7 @@ links: [
 },
 
 
-{ id: 'staurolite', name: '十字石', en: 'Staurolite', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: '', placement: null, height: null, image: null, 
+{ id: 'staurolite', name: '十字石', en: 'Staurolite', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome:  'windswept_hills windswept_gravelly jagged_peaks windswept_forest ', placement: null, height:  '16~160 ' , image: null, 
                 
 note: `十字石は、2つの結晶が互いに貫入して十字架のような形状を形成することがある鉱物です。この現象は貫入双晶と呼ばれ、約60度または90度の角度で交差します。特に90度で交差する結晶は比較的珍しく、鉱物収集家に好まれています。
 
@@ -319,7 +319,7 @@ links: [
 
 
 
-{ id: 'neptunite', name: '海王石', en: 'Neptunite', alias: 'ネプチュナイト　ネプテューヌ　ネプトゥヌス', color: '#d0dc70', status: '実装', dimension: '', biome: '', placement: null, height: null, image: null, 
+{ id: 'neptunite', name: '海王石', en: 'Neptunite', alias: 'ネプチュナイト　ネプテューヌ　ネプトゥヌス', color: '#d0dc70', status: '実装', dimension: '', biome: 'old_growth_pine_taiga old_growth_spruce_taiga taiga ', placement: null, height: '-32~160 ', image: null, 
                
 note: `海王石は、1893年にグリーンランドで発見された鉱物として記載され、ローマ神話の海神ネプトゥヌスにちなんで名付けられました。発見地では、北欧神話の海神エーギルに由来する名前を持つ錐輝石と共存していたため、別の海神の名前が与えられたという興味深い経緯があります。
 
@@ -358,7 +358,42 @@ links: [
 },
 
 
-{ id: '', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: '', placement: null, height: null, image: null, 
+{ id: 'labradorite', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: 'basalt_deltas frozen_ocean deep_frozen_ocean frozen_peaks ', placement: null, height:  '-10~20 ', image: null, 
+                note: '',
+                note_en: '',
+                links: [ {
+        name: '',
+        url: '' }]},
+
+{ id: 'turmalin', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: ' jungle sparse_jungle bamboo_jungle ', placement: null, height: '-16~128 ' , image: null, 
+                note: '',
+                note_en: '',
+                links: [ {
+        name: '',
+        url: '' }]},
+
+        { id: 'mossagate', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: ' jungle sparse_jungle bamboo_jungle ', placement: null, height: '-30~60 ', image: null, 
+                note: '',
+                note_en: '',
+                links: [ {
+        name: '',
+        url: '' }]},
+
+        { id: 'commonopal', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome:  'desert', placement: null, height: '0~40 ' , image: null, 
+                note: '',
+                note_en: '',
+                links: [ {
+        name: '',
+        url: '' }]},
+
+        { id: 'jamborite', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: '', placement: 'serpentinite_top', height:  '-16~96', image: null, 
+                note: '',
+                note_en: '',
+                links: [ {
+        name: '',
+        url: '' }]},
+
+        { id: 'azrite', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: 'badlands wooded_badlands eroded_badlands ', placement: null, height:  '16~96 ', image: null, 
                 note: '',
                 note_en: '',
                 links: [ {
@@ -366,21 +401,10 @@ links: [
         url: '' }]},
 
 
+
 ];
 /* 追記用メモ
-pyretecluster -32~128 Stony_peaks Desert Badlands
-sunstone 60~90 nether_wastes
-labradorite -10~20 basalt_deltas frozen_ocean deep_frozen_ocean frozen_peaks
-fluorite -32~96 dripstone_caves
-petersite 0~112 windswept_savanna savanna_plateau eroded_badlands
-Prehnite -32~64 lush_caves stony_shore deep_ocean
-staurolite 16~160 windswept_hills windswept_gravelly jagged_peaks windswept_forest
-turmalin -16~128 jungle sparse_jungle bamboo_jungle
-mossagate -30~60 jungle sparse_jungle bamboo_jungle
-commonopal 0~40 desert
-jamborite -16~96 
-neptunite -32~160 old_growth_pine_taiga old_growth_spruce_taiga taiga
-azrite 16~96 badlands wooded_badlands eroded_badlands
+
 
 
 
