@@ -69,11 +69,18 @@ links: [
     }]},
       
     { id: 'fluorite', name: '蛍石', en: 'Fluorite', alias: 'ほたるいし けいせき フローライト フルオライト', color: '#c3a0ec', status: '実装', dimension: null, biome: 'dripstone_cavespetersite 0~112 windswept_savanna savanna_plateau eroded_badlands ', placement: null, height: '-32~96 ', image: null, 
-              note: '蛍石は熱水鉱床に産出する代表的な鉱物です。特に石灰岩の亀裂や空洞に、フッ素を含む熱水が流れ込むことで形成される例があります。',
-              note_en:'',
+              note: `蛍石は紫、緑、青、黄色など非常に多彩な色を持ち、一つの結晶内に複数の色が層状に現れることもあります。
+              紫外線を照射すると発光するものがあり、蛍光を意味する「Fluorescence」という言葉は、この鉱物の英名に由来しています。また、
+              立方体の結晶を形成する一方で、劈開によって美しい正八面体に割れる性質を持ちます。高純度の蛍石は優れた光学特性を持つため、
+              望遠鏡や高性能カメラのレンズにも利用されています。`,
+              note_en:`Fluorite occurs in a remarkable variety of colors, including purple, green, blue, and yellow, 
+              sometimes displaying multiple bands of color within a single crystal. Some specimens glow under ultraviolet light, 
+              and the term "fluorescence" was derived from the name of this mineral. Although fluorite commonly forms 
+              cubic crystals, its perfect cleavage allows it to split into beautiful octahedral shapes. High-purity fluorite possesses excellent optical properties and is used in lenses for telescopes and high-performance cameras.`,
                links: [ {
-        name: '',
-        url: ''
+        name: 'Geology.com-Fluorite',
+        url: 'https://geology.com/minerals/fluorite.shtml?utm_source=chatgpt.com'
+      
     }]},
       
     { id: 'peridot', name: 'ペリドット', en: 'Peridot', alias: 'かんらん石 橄欖石', color: '#d0dc70', status: '実装', dimension: 'ネザー', biome: '玄武岩デルタ', placement: null, height: null, image: null, 
@@ -85,12 +92,27 @@ links: [
     }]},
    
     { id: 'pyrite', name: '黄鉄鉱', en: 'Pyrite', alias: 'おうてっこう パイライト', color: '#e5be68', status: '実装', dimension: 'オーバーワールド', biome: 'stony_peaks desert badlands', placement: '床', height: ' -32~128 ', image: 'pyrite_img.png', 
-    note: 'パイライトは非常に産出環境が幅広く、熱水鉱床から堆積岩、石炭層までさまざまな環境で形成されます。石炭層や黒色頁岩にも産出することが知られています。',
-    note_en: 'Pyrite forms in a wide range of geological environments, from hydrothermal deposits to sedimentary rocks and coal seams. It is also known to occur in black shale and coal seams.'},
+    note: `パイライトは金に似た輝きを持つことから「愚者の金（Fool's Gold）」と呼ばれていますが、実際に微量の金を含むこともあり、
+    金の採掘対象となる場合があります。名前はギリシャ語で火を意味する「pyr」に由来し、硬い物質と打ち合わせると火花が散る性質から、
+    先史時代には火起こしに利用されていました。自然界で人工物と見間違えるほど整った立方体の結晶を形成するほか、
+    十二面体や太陽のような放射状の集合体を形成することもあります。`,
+    note_en: `Pyrite is commonly known as "Fool's Gold" because of its resemblance to gold. Ironically, 
+    it can contain traces of actual gold and is sometimes mined as a source of this precious metal. 
+    Its name derives from the Greek word "pyr," meaning fire, and its ability to produce sparks when struck against 
+    hard materials made it useful for fire-starting in prehistoric times. Pyrite naturally forms remarkably precise cubic 
+    crystals that can appear almost artificial, as well as twelve-sided crystals and radiating aggregates resembling the sun.`,
+    links: [ {
+        name: 'University of Waterloo-Pyrite',
+        url: 'https://uwaterloo.ca/earth-sciences-museum/educational-resources/articles/pyrite?utm_source=chatgpt.com'
+
+ name: 'Institute of Natural Sciences-pyrite',
+        url: 'https://www.naturalsciences.be/en/museum/exhibitions-activities/exhibitions/mineral-hall/pyrite?utm_source=chatgpt.com'
+
+
+    }]},
    
-    { id: 'labradorite', name: 'ラブラドライト', en: 'Labradorite', alias: '曹灰長石', color: '#83c6d0', status: '実装',dimension: 'オーバーワールド',
-biome: 'basalt_deltas frozen_ocean deep_frozen_ocean frozen_peaks',
-placement: null,height: '-10~20', image: null, 
+    { id: 'labradorite', name: 'ラブラドライト', en: 'Labradorite', alias: '曹灰長石', color: '#83c6d0', status: '実装',
+        dimension: 'オーバーワールド',biome: 'basalt_deltas frozen_ocean deep_frozen_ocean frozen_peaks',placement: null,height: '-10~20', image: null, 
              
 note: `ラブラドライトは、カナダのラブラドル地方にちなんで名付けられた斜長石の一種です。見る角度によって青色や緑色、金色などの輝きを放つことがあり、この現象はラブラドレッセンスと呼ばれています。
 
@@ -206,17 +228,19 @@ links: [
 biome: 'badlands wooded_badlands eroded_badlands',
 placement: null,
 height: '16~96', image: null, url: 'https://geology.com/minerals/azurite.shtml?utm_source=chatgpt.com',
-             note: 'アズライトは銅鉱床の風化によって生じる二次鉱物で、二酸化炭素を含んだ水が銅鉱石と反応し、岩盤の亀裂や空洞に析出します。アメリカのアリゾナ州やモロッコ、ナミビアなどにも著名な産地があります。',
-
-             note_en: 'Azurite is a secondary mineral formed through the weathering of copper deposits. Water containing dissolved carbon dioxide reacts with copper-bearing minerals, causing azurite to crystallize in fractures and cavities within rocks. Notable localities include Arizona in the United States, Morocco, and Namibia.',
+             note: 'アズライトは銅を含む鉱物で、その鮮やかな青色から、古代エジプトや中世ヨーロッパでは青色顔料として利用されていました。名前は空色や青色を意味する言葉に由来しています。地表付近の銅鉱床で形成されることが多く、周囲の化学的環境の変化によって緑色のマラカイト（孔雀石）へと変化することがあります。両者が混在した標本はアズロマラカイトと呼ばれ、青と緑が織りなす独特の模様から観賞用としても人気があります。',
+note_en: 'Azurite is a copper-bearing mineral prized for its vivid blue color, which made it a valuable blue pigment in ancient Egypt and medieval Europe. Its name is derived from a word meaning azure or blue. It commonly forms in the near-surface oxidation zones of copper deposits and can gradually transform into green malachite as surrounding chemical conditions change. Specimens containing both minerals are known as azurmalachite and are prized for their distinctive patterns of blue and green.',
 links: [
     {
         name: 'Wikipedia',
         //表示するサイト名
         url: 'https://ja.wikipedia.org/wiki/藍銅鉱',
         //日本語版・共通のURL
-        url_en: 'https://en.wikipedia.org/wiki/Azurite'
+        url_en: 'https://en.wikipedia.org/wiki/Azurite',
         //英語版のURL（省略可能）
+    name: 'Geology.com-Azurite',
+    url: 'https://geology.com/minerals/azurite.shtml?utm_source=chatgpt.com'
+    
     },
     {
         name: 'Mindat.org',
@@ -374,25 +398,43 @@ links: [
 
 
         { id: 'mossagate', name: 'モスアゲート', en: 'Moss Agate', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: ' jungle sparse_jungle bamboo_jungle ', placement: null, height: '-30~60 ', image: null, 
-                note: '',
-                note_en: '',
+                note: 'モスアゲートは、半透明の玉髄の内部に苔や植物を思わせる模様を持つ鉱物です。これらの模様は実際の植物や化石ではなく、鉄やマンガンなどを含む鉱物の内包物によって形成されています。瑪瑙という名前を持ちながら、一般的な瑪瑙に見られる縞模様を持たないことが多いのも特徴です。かつてヨーロッパでは豊作をもたらす石と考えられ、農業に関わる人々のお守りとして珍重されていました。内部の模様は標本ごとに異なり、森林や水草、風景画のように見えるものもあります。',
+                note_en: 'Moss agate is a variety of chalcedony containing moss-like or plant-like patterns within its translucent structure. These patterns are not actual plants or fossils, but are formed by mineral inclusions containing elements such as iron and manganese. Despite its name, moss agate often lacks the characteristic banding found in typical agates. In European folklore, it was believed to encourage abundant harvests and was treasured as a talisman by people involved in agriculture. Each specimen displays unique patterns, sometimes resembling forests, aquatic plants, or miniature landscape paintings.',
+                
                 links: [ {
-        name: '',
-        url: '' }]},
+                name: 'International Gem Society-Moss Agate',
+                url: 'https://www.gemsociety.org/article/moss-agate-engagement-ring-guide/?utm_source=chatgpt.com', 
+        name: 'Getty Research Institute-Moss Agate',
+        url: 'https://www.getty.edu/vow/AATFullDisplay?subjectid=300264634&utm_source=chatgpt.com' }]},
 
         { id: 'commonopal', name: 'コモンオパール', en: 'Common Opal', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome:  'desert', placement: null, height: '0~40 ' , image: null, 
-                note: '',
-                note_en: '',
+               note: 'コモンオパールは、水分を含む非晶質のシリカからなる準鉱物です。プレシャスオパールに見られる虹色の輝き（遊色効果）を持ちませんが、乳白色、桃色、青色、緑色など多彩な色を持ち、柔らかな光沢や独特の透明感が魅力です。プレシャスオパールの遊色効果は、規則的に配列した微小なシリカ球による光の回折によって生じます。一方、コモンオパールでは遊色効果を生じるような規則的な構造が十分に発達していません。赤色や橙色を特徴とするファイアオパールは地色による分類であり、遊色効果を持つものと持たないものの両方が存在します。オパールの名称はラテン語の「opalus」に由来し、さらに古い語源として宝石を意味するサンスクリット語の「upala」が有力な説の一つとされています。古代ローマでは愛や希望の象徴として珍重され、1世紀の博物学者プリニウスもその美しさを書き残しています。19世紀末にはオーストラリアで商業的な採掘が始まり、世界のオパール市場は大きく変化しました。コモンオパールにも長い装飾文化の歴史があり、アンデス地方やメソアメリカ、ヨーロッパなどで装身具や彫刻品の素材として利用されてきました。植物の枝のような内包物や陶器を思わせる滑らかな質感、美しい天然の色彩を持つものもあり、虹色の輝きとは異なる独自の美しさを楽しむことができます。',
+　　　　　　　　note_en: 'Common opal is a mineraloid composed of hydrated amorphous silica. Although it lacks the rainbow-like play-of-color seen in precious opal, it occurs in a wide range of colors, including milky white, pink, blue, and green, and is admired for its soft luster and distinctive translucency. The play-of-color in precious opal results from the diffraction of light by regularly arranged microscopic silica spheres. In common opal, the ordered structures necessary to produce this effect are insufficiently developed. Fire opal, characterized by its red or orange body color, is classified by color and may occur with or without play-of-color. The name opal derives from the Latin word "opalus," with the Sanskrit word "upala," meaning precious stone, considered one of its possible earlier origins. In ancient Rome, opal was treasured as a symbol of love and hope, and its beauty was documented by the first-century naturalist Pliny the Elder. Commercial opal mining began in Australia in the late nineteenth century, significantly transforming the global opal market. Common opal also has a long history of ornamental use in Andean, Mesoamerican, and European cultures, where it has been fashioned into jewelry and carvings. Some varieties display branching mineral inclusions, smooth porcelain-like textures, or beautiful natural colors, offering a distinctive beauty beyond the rainbow-like brilliance of precious opal.',
                 links: [ {
-        name: '',
-        url: '' }]},
+        name: 'Geoscience Australia-Opal',
+        url: 'https://www.ga.gov.au/education/minerals-energy/australian-mineral-facts/opal?utm_source=chatgpt.com' ,
+            name: 'CIBJO-Opal Guide (PDF)',
+        url: 'https://cibjo.org/wp-content/uploads/2026/09/CIBJO-Opal-Guide-FINAL-CONGRESS-2026-COMPRESSED.pdf?utm_source=chatgpt.com' ,
+        
+    
+    
+    }]},
 
         { id: 'jamborite', name: 'ジャンボライト', en: 'Jamborite', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: '', placement: 'serpentinite_top', height:  '-16~96', image: null, 
-                note: '',
-                note_en: '',
+             note: 'ジャンボライトは、ニッケルを主成分とする希少な緑色の鉱物で、1971年に新鉱物として承認され、1973年にイタリア産の標本をもとに記載されました。名前はカナダの鉱物学者ジョン・L・ジャンボーにちなんで付けられています。主にミレライト（針ニッケル鉱）などの硫化鉱物が酸化・変質することで形成され、元の鉱物の針状構造を残したまま、鮮やかな緑色の繊維状集合体となることがあります。大きな結晶を形成することは珍しく、その繊細な結晶の美しさは拡大観察によって一層引き立ちます。イタリアのオフィオライトと呼ばれる岩石群の空洞に産出するほか、日本でも愛知県新城市の蛇紋岩から産出が報告されています。宝石や工業原料として広く利用される鉱物ではありませんが、その希少性や独特の形成過程から、鉱物学的に興味深い収集対象となっています。',
+note_en: 'Jamborite is a rare green nickel-rich mineral approved as a new mineral species in 1971 and formally described in 1973 from Italian specimens. It was named in honor of the Canadian mineralogist John L. Jambor. It primarily forms through the oxidation and alteration of sulfide minerals such as millerite, sometimes preserving their original needle-like structures while developing vivid green fibrous aggregates. Large crystals are uncommon, and the beauty of its delicate formations becomes particularly apparent under magnification. Jamborite occurs in cavities within ophiolitic rocks in Italy and has also been reported from serpentinite in Shinshiro, Aichi Prefecture, Japan. Although it is not widely used as a gemstone or industrial material, its rarity and distinctive formation process make it a mineral of particular interest to collectors and mineralogists.',
                 links: [ {
-        name: '',
-        url: '' }]},
+        name: 'National Museum Wales-Jamborite',
+        url: 'https://museum.wales/mineralogy-of-wales/database/?mineral=291&name=Jamborite&utm_source=chatgpt.com', 
+         name: 'New York State Museum-Jamborite',
+        url: 'https://nysm.nysed.gov/research-collections/geology/mineralogy/news/first-occurrence-dissakisite-ce-and-jamborite-new-york?utm_source=chatgpt.com', 
+        
+    
+    
+    
+    
+    
+    }]},
 
        
 
