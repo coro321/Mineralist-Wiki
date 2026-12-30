@@ -103,8 +103,7 @@ links: [
     crystals that can appear almost artificial, as well as twelve-sided crystals and radiating aggregates resembling the sun.`,
     links: [ {
         name: 'University of Waterloo-Pyrite',
-        url: 'https://uwaterloo.ca/earth-sciences-museum/educational-resources/articles/pyrite?utm_source=chatgpt.com'
-
+        url: 'https://uwaterloo.ca/earth-sciences-museum/educational-resources/articles/pyrite?utm_source=chatgpt.com' },{
  name: 'Institute of Natural Sciences-pyrite',
         url: 'https://www.naturalsciences.be/en/museum/exhibitions-activities/exhibitions/mineral-hall/pyrite?utm_source=chatgpt.com'
 
@@ -234,7 +233,7 @@ links: [
     {
         name: 'Wikipedia',
         //表示するサイト名
-        url: 'https://ja.wikipedia.org/wiki/藍銅鉱',
+        url: 'https://ja.wikipedia.org/wiki/藍銅鉱', 
         //日本語版・共通のURL
         url_en: 'https://en.wikipedia.org/wiki/Azurite',
         //英語版のURL（省略可能）

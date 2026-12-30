@@ -97,14 +97,16 @@ const biomeNames = {
         ja: '平原',
         en: 'Plains'
     },
-    sunflower_plains {
+    sunflower_plains: {
         ja: 'ヒマワリ平原',
         en: 'Sunflower plains'
     },
-    snowy_plains {
+    snowy_plains: {
         ja:'雪原',
         en: 'Snowy plains'
     },
-    ice_spikes
-
+   ice_spikes: {
+    ja: '氷樹',
+    en: 'Ice Spikes'
+}
 };
