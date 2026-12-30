@@ -84,11 +84,13 @@ links: [
         url: ''
     }]},
    
-    { id: 'pyrite', name: '黄鉄鉱', en: 'Pyrite', alias: 'おうてっこう パイライト', color: '#e5be68', status: '実装', dimension: 'オーバーワールド', biome: 'Stony_peaks Desert Badlands', placement: 床, height: ' -32~128 ', image: 'pyrite_img.png', 
+    { id: 'pyrite', name: '黄鉄鉱', en: 'Pyrite', alias: 'おうてっこう パイライト', color: '#e5be68', status: '実装', dimension: 'オーバーワールド', biome: 'Stony_peaks Desert Badlands', placement: '床', height: ' -32~128 ', image: 'pyrite_img.png', 
     note: 'パイライトは非常に産出環境が幅広く、熱水鉱床から堆積岩、石炭層までさまざまな環境で形成されます。石炭層や黒色頁岩にも産出することが知られています。',
     note_en: 'Pyrite forms in a wide range of geological environments, from hydrothermal deposits to sedimentary rocks and coal seams. It is also known to occur in black shale and coal seams.'},
    
-    { id: 'labradorite', name: 'ラブラドライト', en: 'Labradorite', alias: '曹灰長石', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド', biome: null, placement: null, height: ' 20 ~ -10 ', image: null, 
+    { id: 'labradorite', name: 'ラブラドライト', en: 'Labradorite', alias: '曹灰長石', color: '#83c6d0', status: '実装',dimension: 'オーバーワールド',
+biome: 'basalt_deltas frozen_ocean deep_frozen_ocean frozen_peaks',
+placement: null,height: '-10~20', image: null, 
              
 note: `ラブラドライトは、カナダのラブラドル地方にちなんで名付けられた斜長石の一種です。見る角度によって青色や緑色、金色などの輝きを放つことがあり、この現象はラブラドレッセンスと呼ばれています。
 
@@ -197,7 +199,10 @@ links: [
     }]},
 
 
-       { id: 'azurite', name: 'アズライト', en: 'Azurite', alias: '', color: '#a8b98a', status: '実装', dimension: null, biome: null, placement: null, height: 'Y=16～96', image: null, url: 'https://geology.com/minerals/azurite.shtml?utm_source=chatgpt.com',
+       { id: 'azurite', name: 'アズライト', en: 'Azurite', alias: '', color: '#a8b98a', status: '実装', dimension: 'オーバーワールド',
+biome: 'badlands wooded_badlands eroded_badlands',
+placement: null,
+height: '16~96', image: null, url: 'https://geology.com/minerals/azurite.shtml?utm_source=chatgpt.com',
              note: 'アズライトは銅鉱床の風化によって生じる二次鉱物で、二酸化炭素を含んだ水が銅鉱石と反応し、岩盤の亀裂や空洞に析出します。アメリカのアリゾナ州やモロッコ、ナミビアなどにも著名な産地があります。',
 
              note_en: 'Azurite is a secondary mineral formed through the weathering of copper deposits. Water containing dissolved carbon dioxide reacts with copper-bearing minerals, causing azurite to crystallize in fractures and cavities within rocks. Notable localities include Arizona in the United States, Morocco, and Namibia.',
@@ -215,7 +220,7 @@ links: [
         url: 'https://www.mindat.org/min-447.html'
     }]},
        
- { id: 'sunstone', name: 'サンストーン', en: 'Sunstone', alias: '', color: '#d0dc70', status: '実装', dimension: 'nether', biome: 'nether_wastes ', placement: 床, height:  '60~90 ', image: null, 
+ { id: 'sunstone', name: 'サンストーン', en: 'Sunstone', alias: '', color: '#d0dc70', status: '実装', dimension: 'nether', biome: 'nether_wastes ', placement: '床', height:  '60~90 ', image: null, 
                 
 note: `サンストーンは、太陽の光を閉じ込めたような輝きを持つ長石類の宝石です。結晶内部に含まれる赤鉄鉱や自然銅などの微細な板状結晶が光を反射することで、アベンチュレッセンスと呼ばれる独特の光学現象を示すことがあります。
 
@@ -282,7 +287,10 @@ links: [
 },
 
 
-{ id: 'tourmaline', name: 'トルマリン', en: 'Tourmaline', alias: '電気石', color: '#d0dc70', status: '実装', dimension: '', biome: '', placement: null, height: null, image: null, 
+{ id: 'tourmaline', name: 'トルマリン', en: 'Tourmaline', alias: '電気石', color: '#d0dc70', status: '実装', dimension: 'オーバーワールド',
+biome: 'jungle sparse_jungle bamboo_jungle',
+placement: null,
+height: '-16~128', image: null, 
                 
 note: `トルマリンは、温度変化や圧力によって結晶表面に電荷が生じるという特殊な性質を持っています。日本ではこの性質にちなんで電気石と呼ばれています。
 
@@ -358,19 +366,9 @@ links: [
 },
 
 
-{ id: 'labradorite', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: 'basalt_deltas frozen_ocean deep_frozen_ocean frozen_peaks ', placement: null, height:  '-10~20 ', image: null, 
-                note: '',
-                note_en: '',
-                links: [ {
-        name: '',
-        url: '' }]},
 
-{ id: 'turmalin', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: ' jungle sparse_jungle bamboo_jungle ', placement: null, height: '-16~128 ' , image: null, 
-                note: '',
-                note_en: '',
-                links: [ {
-        name: '',
-        url: '' }]},
+
+
 
         { id: 'mossagate', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: ' jungle sparse_jungle bamboo_jungle ', placement: null, height: '-30~60 ', image: null, 
                 note: '',
@@ -393,12 +391,7 @@ links: [
         name: '',
         url: '' }]},
 
-        { id: 'azrite', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: 'badlands wooded_badlands eroded_badlands ', placement: null, height:  '16~96 ', image: null, 
-                note: '',
-                note_en: '',
-                links: [ {
-        name: '',
-        url: '' }]},
+       
 
 
 
