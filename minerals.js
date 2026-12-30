@@ -19,7 +19,7 @@ const minerals = [
               color: '#f89969',
               status: '試作済み',
               dimension: null,
-              biome: 'taiga snowy_tiaga old_growth_pine_taiga old_growth_spruce_taiga  ',
+              biome: 'taiga snowy_taiga old_growth_pine_taiga old_growth_spruce_taiga  ',
               placement: null,
               height: '0~40 ',
               image: null,
@@ -84,7 +84,7 @@ links: [
         url: ''
     }]},
    
-    { id: 'pyrite', name: '黄鉄鉱', en: 'Pyrite', alias: 'おうてっこう パイライト', color: '#e5be68', status: '実装', dimension: 'オーバーワールド', biome: 'Stony_peaks Desert Badlands', placement: '床', height: ' -32~128 ', image: 'pyrite_img.png', 
+    { id: 'pyrite', name: '黄鉄鉱', en: 'Pyrite', alias: 'おうてっこう パイライト', color: '#e5be68', status: '実装', dimension: 'オーバーワールド', biome: 'stony_peaks desert badlands', placement: '床', height: ' -32~128 ', image: 'pyrite_img.png', 
     note: 'パイライトは非常に産出環境が幅広く、熱水鉱床から堆積岩、石炭層までさまざまな環境で形成されます。石炭層や黒色頁岩にも産出することが知られています。',
     note_en: 'Pyrite forms in a wide range of geological environments, from hydrothermal deposits to sedimentary rocks and coal seams. It is also known to occur in black shale and coal seams.'},
    
@@ -123,7 +123,10 @@ links: [
         url: 'https://geology.com/gemstones/labradorite/'
     }]},
      
-    { id: 'prehnite', name: 'ぶどう石', en: 'Prehnite', alias: 'プレーナイト ', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド',  biome:  ' lush_caves stony_shore deep_ocean ',　height: '-32~64 ', image: null, 
+    { id: 'prehnite', name: 'ぶどう石', en: 'Prehnite', alias: 'プレーナイト ', color: '#83c6d0', status: '実装', dimension: 'オーバーワールド',  biome: 'lush_caves stony_shore deep_ocean',
+placement: null,
+height: '-32~64',
+image: null,
               
 note: `ぶどう石は、1788年にオランダの軍人ヘンドリック・フォン・プレーンにちなんで命名された鉱物で、人名に由来する名前を与えられた最初の鉱物とされています。日本では、結晶の集合体がぶどうの房に似ていることから、ぶどう石と呼ばれています。
 
@@ -251,7 +254,7 @@ links: [
 },
 
 
-{ id: 'staurolite', name: '十字石', en: 'Staurolite', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome:  'windswept_hills windswept_gravelly jagged_peaks windswept_forest ', placement: null, height:  '16~160 ' , image: null, 
+{ id: 'staurolite', name: '十字石', en: 'Staurolite', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: 'windswept_hills windswept_gravelly_hills jagged_peaks windswept_forest', placement: null, height:  '16~160 ' , image: null, 
                 
 note: `十字石は、2つの結晶が互いに貫入して十字架のような形状を形成することがある鉱物です。この現象は貫入双晶と呼ばれ、約60度または90度の角度で交差します。特に90度で交差する結晶は比較的珍しく、鉱物収集家に好まれています。
 
@@ -370,21 +373,21 @@ links: [
 
 
 
-        { id: 'mossagate', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: ' jungle sparse_jungle bamboo_jungle ', placement: null, height: '-30~60 ', image: null, 
+        { id: 'mossagate', name: 'モスアゲート', en: 'Moss Agate', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: ' jungle sparse_jungle bamboo_jungle ', placement: null, height: '-30~60 ', image: null, 
                 note: '',
                 note_en: '',
                 links: [ {
         name: '',
         url: '' }]},
 
-        { id: 'commonopal', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome:  'desert', placement: null, height: '0~40 ' , image: null, 
+        { id: 'commonopal', name: 'コモンオパール', en: 'Common Opal', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome:  'desert', placement: null, height: '0~40 ' , image: null, 
                 note: '',
                 note_en: '',
                 links: [ {
         name: '',
         url: '' }]},
 
-        { id: 'jamborite', name: '', en: '', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: '', placement: 'serpentinite_top', height:  '-16~96', image: null, 
+        { id: 'jamborite', name: 'ジャンボライト', en: 'Jamborite', alias: '', color: '#d0dc70', status: '実装', dimension: '', biome: '', placement: 'serpentinite_top', height:  '-16~96', image: null, 
                 note: '',
                 note_en: '',
                 links: [ {
